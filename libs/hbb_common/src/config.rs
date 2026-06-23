@@ -117,7 +117,7 @@ const CHARS: &[char] = &[
     'm', 'n', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z',
 ];
 
-pub const RENDEZVOUS_SERVERS: &[&str] = &["14.246.3.215"];
+pub const RENDEZVOUS_SERVERS: &[&str] = &["192.168.88.230"];
 pub const RS_PUB_KEY: &str = "OSB3kgvGtDzuqcr5EvaxRmN2OCPShBLhPw1c3MW5ygY=";
 
 pub const RENDEZVOUS_PORT: i32 = 21116;
