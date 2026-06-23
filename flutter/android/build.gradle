@@ -1,0 +1,31 @@
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+        maven { url 'https://jitpack.io' }
+    }
+}
+
+rootProject.buildDir = '../build'
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+}
+subprojects {
+    project.evaluationDependsOn(':app')
+
+}
+
+subprojects { project ->
+    project.pluginManager.withPlugin("com.android.library") {
+        if (project.hasProperty('android') && project.android.namespace == null) {
+            def namespaceStr = project.group
+            if (namespaceStr == null || namespaceStr.isEmpty()) {
+                namespaceStr = "com.example." + project.name.replace('-', '_')
+            }
+            project.android.namespace = namespaceStr
+        }
+    }
+}
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}
