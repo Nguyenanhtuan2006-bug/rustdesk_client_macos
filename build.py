@@ -284,6 +284,8 @@ def get_features(args):
     if osx:
         if args.screencapturekit:
             features.append('screencapturekit')
+    if not windows and not osx:
+        features.append('linux-pkg-config')
     print("features:", features)
     return features
 

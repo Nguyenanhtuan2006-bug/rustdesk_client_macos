@@ -5,12 +5,12 @@ echo "=== RustDesk Ubuntu Client Build Helper ==="
 echo "This script helps you install the necessary dependencies and compile RustDesk on Ubuntu."
 echo ""
 echo "Step 1: Installing system dependencies..."
-echo "Running: sudo apt update && sudo apt install -y build-essential clang cmake ninja-build pkg-config libgtk-3-dev libasound2-dev libxdo-dev libpulse-dev libnss3-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libssl-dev libpam0g-dev libx11-dev libxcb-shape0-dev libxcb-xfixes0-dev libxcb-randr0-dev libxcb-xtest0-dev"
+echo "Running: sudo apt update && sudo apt install -y build-essential clang cmake ninja-build pkg-config libgtk-3-dev libasound2-dev libxdo-dev libpulse-dev libnss3-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libssl-dev libpam0g-dev libx11-dev libxcb-shape0-dev libxcb-xfixes0-dev libxcb-randr0-dev libxcb-xtest0-dev libvpx-dev libaom-dev libopus-dev libyuv-dev"
 echo "Note: If prompted, please enter your sudo password."
 echo ""
 
 sudo apt update
-sudo apt install -y build-essential clang cmake ninja-build pkg-config libgtk-3-dev libasound2-dev libxdo-dev libpulse-dev libnss3-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libssl-dev libpam0g-dev libx11-dev libxcb-shape0-dev libxcb-xfixes0-dev libxcb-randr0-dev libxcb-xtest0-dev
+sudo apt install -y build-essential clang cmake ninja-build pkg-config libgtk-3-dev libasound2-dev libxdo-dev libpulse-dev libnss3-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libssl-dev libpam0g-dev libx11-dev libxcb-shape0-dev libxcb-xfixes0-dev libxcb-randr0-dev libxcb-xtest0-dev libvpx-dev libaom-dev libopus-dev libyuv-dev
 
 # Check if rustup is installed
 if ! command -v cargo &> /dev/null; then
