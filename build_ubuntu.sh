@@ -56,6 +56,7 @@ flutter_rust_bridge_codegen --rust-input ./src/flutter_ffi.rs --dart-output ./fl
 echo ""
 echo "Step 7: Building RustDesk Client..."
 export CXXFLAGS="-include cstdint"
+export PKG_CONFIG_PATH="$PWD/pkgconfig:$PKG_CONFIG_PATH"
 python3 build.py --flutter
 
 echo ""
